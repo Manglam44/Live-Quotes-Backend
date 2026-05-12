@@ -1,0 +1,13 @@
+{
+    "ZC": { "symbol": "ZC", "exchange": "CBOT",  "currency": "USD", "name": "CORN",        "multiplier": "5000",  "tradingClass": "ZC" },
+    "ZW": { "symbol": "ZW", "exchange": "CBOT",  "currency": "USD", "name": "WHEAT",       "multiplier": "5000",  "tradingClass": "ZW" },
+    "ZS": { "symbol": "ZS", "exchange": "CBOT",  "currency": "USD", "name": "SOYBEANS",    "multiplier": "5000",  "tradingClass": "ZS" },
+    "ZL": { "symbol": "ZL", "exchange": "CBOT",  "currency": "USD", "name": "SOYBEAN OIL",   "multiplier": "60000",  "tradingClass": "ZL" },
+    "ZM": { "symbol": "ZM", "exchange": "CBOT",  "currency": "USD", "name": "SOYBEAN MEAL",   "multiplier": "100",  "tradingClass": "ZM" },
+    "ZO": { "symbol": "ZO", "exchange": "CBOT", "currency": "USD", "name": "Oats (E)", "multiplier": "5000", "tradingClass": "ZO" },
+    "ZR": { "symbol": "ZR", "exchange": "CBOT", "currency": "USD", "name": "Rough Rice (E)", "multiplier": "2000", "tradingClass": "ZR" },
+    "GC": { "symbol": "GC", "exchange": "COMEX", "currency": "USD", "name": "GOLD",        "multiplier": "100",   "tradingClass": "GC" },
+    "CL": { "symbol": "CL", "exchange": "NYMEX", "currency": "USD", "name": "CRUDE OIL",   "multiplier": "1000",  "tradingClass": "CL" },
+    "SI": { "symbol": "SI", "exchange": "COMEX", "currency": "USD", "name": "SILVER",      "multiplier": "5000",  "tradingClass": "SI" },
+    "CU": { "symbol": "HG", "exchange": "COMEX", "currency": "USD", "name": "COPPER",      "multiplier": "25000", "tradingClass": "HG" }
+}

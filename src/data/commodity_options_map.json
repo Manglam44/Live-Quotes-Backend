@@ -1,0 +1,12 @@
+{
+  "ZC": {"symbol": "ZC", "exchange": "CBOT", "currency": "USD", "name": "CORN OPTION", "tradingClass": "OZC", "multiplier": "5000", "strike": 500, "right": "C"},
+  "ZW": {"symbol": "ZW", "exchange": "CBOT", "currency": "USD", "name": "WHEAT OPTION", "tradingClass": "OZW", "multiplier": "5000", "strike": 600, "right": "C"},
+  "ZS": {"symbol": "ZS", "exchange": "CBOT", "currency": "USD", "name": "SOYBEAN OPTION", "tradingClass": "OZS", "multiplier": "5000", "strike": 1200, "right": "C"},
+  "ZO": {"symbol": "ZO", "exchange": "CBOT", "currency": "USD", "name": "OATS OPTION (E)", "tradingClass": "OZO", "multiplier": "5000", "strike": 300, "right": "C"},
+  "ZR": {"symbol": "ZR", "exchange": "CBOT", "currency": "USD", "name": "ROUGH RICE OPTION (E)", "tradingClass": "OZR", "multiplier": "2000", "strike": 20, "right": "C"},
+  "ZF": {"symbol": "ZF", "exchange": "CBOT", "currency": "USD", "name": "5-YEAR T-NOTE OPTION (E)", "tradingClass": "OZF", "multiplier": "1000", "strike": 100, "right": "C"},
+  "GC": {"symbol": "GC", "exchange": "COMEX", "currency": "USD", "name": "GOLD OPTION", "tradingClass": "OG", "multiplier": "100", "strike": 2500, "right": "C"},
+  "CL": {"symbol": "CL", "exchange": "NYMEX", "currency": "USD", "name": "CRUDE OIL OPTION", "tradingClass": "LO", "multiplier": "1000", "strike": 70, "right": "C"},
+  "SI": {"symbol": "SI", "exchange": "COMEX", "currency": "USD", "name": "SILVER OPTION", "tradingClass": "SO", "multiplier": "5000", "strike": 28, "right": "C"},
+  "CU": {"symbol": "HG", "exchange": "COMEX", "currency": "USD", "name": "COPPER OPTION", "tradingClass": "HXE", "multiplier": "25000", "strike": 4, "right": "C"}
+}
